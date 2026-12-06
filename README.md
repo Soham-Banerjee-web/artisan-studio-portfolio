@@ -1,0 +1,2 @@
+# Artisan Studio portfolio
+Run `python -m http.server 8000` from this folder and open http://localhost:8000. Internet access is required for the model-viewer CDN. Original photos are included; the demo GLB is procedural, not original artwork. Use Test GLB to preview a local file or replace assets/demo.glb for permanent deployment. Edit the works array and artist text in index.html. Confirm titles, rights, materials, dimensions and biography before publication. Static site suitable for GitHub Pages. Browser rendering has not been tested.
